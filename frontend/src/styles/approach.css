@@ -1,0 +1,43 @@
+.heading {
+    font-weight: 400;
+    font-size: 48px;
+    letter-spacing: 2px;
+    line-height: 40px;
+}
+.image1,
+.image2,
+.image3,
+.image4 {
+    width: 15dvw;
+    height: 38dvh;
+    overflow: hidden;
+}
+.image1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.5); /* Zoom in */
+    object-position: 0% 180%;
+}
+.image2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.5); /* Zoom in */
+    object-position: 0% -100%;
+}
+
+.image3 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 0% 200%;
+}
+
+.image4 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(0.1);
+    object-position: 0% 0%;
+}

@@ -1,0 +1,89 @@
+.custom-head {
+  line-height: 40px;
+}
+.collection-product-list-container {
+  margin-top: 20px;
+}
+
+.collection-product-list {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.modal-collection-product-item {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.collection-product-image {
+  width: 15dvw;
+  height: 30dvh;
+  cursor: pointer;
+  object-fit: cover;
+}
+
+.modal-collection-product-info {
+  margin-top: 10px;
+  text-align: start;
+  width: 15dvw;
+  margin-left: 0dvw;
+}
+
+.modal-collection-product-description {
+  margin-bottom: 0;
+  font-size: 14px;
+}
+
+.modal-collection-product-name {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.modal-collection-product-price {
+  font-size: 16px;
+  font-weight: 500;
+  float: right;
+  margin-top: -0.5dvh;
+}
+
+.loading {
+  font-size: 18px;
+  color: #888;
+}
+
+.custom-head {
+  line-height: 40px;
+}
+
+.btn {
+  padding: 10px 20px;
+}
+.col-4 {
+  width: 32% !important;
+}
+.custom-hover {
+  cursor: pointer;
+}
+.custom-button {
+  border: none;
+  background-color: transparent;
+}
+.custom-image {
+  margin-top: -26px;
+}
+.custom-heading {
+  margin-left: 2dvw;
+}
+.custom-margin-year {
+  margin-right: 2.6dvw;
+}
+
+.add-icon-container-xiv {
+  z-index: 1000;
+  border: none;
+  margin-top: -3.5dvh;
+}
+.highlight{
+  font-size: large;
+  font-weight: bolder;
+}

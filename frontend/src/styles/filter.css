@@ -1,0 +1,73 @@
+.custom-heading-filter {
+  font-weight: 700;
+  font-size: 16px;
+  margin-top: 14dvh;
+  padding-left: 2rem;
+}
+.custom-filter-ul li {
+  width: 2.5dvw;
+  height: 5dvh;
+  padding: 0;
+  font-weight: 500;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #000;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.custom-line {
+  width: 18dvw;
+}
+.custom-grid {
+  display: grid;
+  grid-template-columns: auto 2fr;
+}
+.custom-selected-size {
+  border: 2px solid #000 !important;
+  color: #000 !important;
+  font-weight: 600 !important;
+}
+.custom-count {
+  color: blue;
+}
+.custom-filter-comp {
+  margin-left: 0 !important;
+}
+.custom-checkbox {
+  width: 2dvw;
+  height: 4dvh;
+}
+.filter-button-category {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer !important;
+  border: 1px solid #000;
+  width: 5dvw;
+}
+.color-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.color-box {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #000;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.custom-price-input {
+  width: 6dvw;
+  height: 4dvh;
+}
+.accordion-button {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  color: #000 !important;
+}

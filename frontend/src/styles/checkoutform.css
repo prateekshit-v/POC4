@@ -1,0 +1,43 @@
+.checkout-main-heading-button {
+  border: none;
+  width: 10dvw;
+  height: 5dvh;
+  margin-left: -1.5dvw;
+  font-weight: 500;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+  background-color: transparent;
+  transition: background-color 0.3s;
+}
+.custom-selected-size {
+  color: #000 !important;
+  font-weight: 600 !important;
+}
+.form-control {
+  background-color: transparent;
+  padding-left: 2dvw;
+  padding-top: 2dvh;
+  padding-bottom: 2dvh;
+  margin-top: 2dvh;
+}
+
+.checkout-submit-button {
+    padding-left: 1dvw;
+    margin-right: 1dvw;
+    background-color: #d9d9d9;
+    border: none;
+    width: 15dvw;
+    height: 5dvh;
+    font-weight: 500;
+    font-size: 16px;
+  }
+.checkout-submit-button img{
+    transform: rotate(180deg);}
+
+#country option{
+  color: grey !important;
+  font-weight: 500;
+  font-size: 16px;
+}

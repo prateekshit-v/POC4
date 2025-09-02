@@ -1,0 +1,9 @@
+.cart-total {
+  border: 2px solid #ccc;
+}
+.cart-total-agree {
+  letter-spacing: 0;
+}
+.checkout-submit-button {
+  width: 18dvw;
+}

@@ -1,0 +1,47 @@
+.order-item-image {
+  width: 20dvw;
+  height: 40dvh;
+  cursor: pointer;
+}
+.product-info {
+  margin-top: -1.3dvh;
+  width: 14.5dvw;
+}
+.main-product-display-checkout {
+  height: 50dvh !important;
+}
+.remove-from-cart,
+.refresh-changes {
+  border: none;
+  background-color: transparent;
+}
+.refresh-changes {
+  margin-left: -0.3dvw;
+}
+.refresh-icon-down {
+  margin-left: -0.6dvw;
+}
+.refresh-icon-up {
+  margin-top: -2dvh;
+  margin-left: 0.4dvw;
+}
+.main-quantity-product {
+  background-color: transparent;
+  border: 1px solid gray;
+  font-size: larger;
+}
+.order-item-image-text {
+  margin-left: 1dvw;
+}
+.display-order-favorite-button {
+  top: 18.5dvw;
+  left: 21dvh;
+  border: none;
+  background-color: transparent;
+}
+.display-order-favorite-icon {
+  height: 3dvh;
+  width: 3dvw;
+  background-color: transparent;
+  cursor: pointer;
+}

@@ -1,0 +1,20 @@
+.product-list-favourites {
+  height: 50dvh;
+}
+.product-card-favourites {
+  width: 23dvw;
+}
+.product-details-favourites {
+  width: 15dvw;
+}
+.color-box-favourites{
+    margin-top: -1dvh;
+}
+.price-favourites{
+    margin-top: -0.5dvh;
+}
+.product-image-favourites{
+    width: 15dvw;
+    height: 38dvh;
+    cursor: pointer;
+}

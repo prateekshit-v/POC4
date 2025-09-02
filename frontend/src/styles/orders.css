@@ -1,0 +1,45 @@
+.order-checkout {
+  width: 35dvw;
+  border: 2px solid #ccc;
+  padding-bottom: 0 !important;
+}
+.order-details {
+  width: 100%;
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.checkout-order-item-image {
+  width: 11dvw;
+  height: 12dvw;
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+.order-item-info {
+  flex-grow: 1;
+}
+
+.order-total {
+  margin-top: 20px;
+  font-weight: bold;
+}
+.main-product-display-checkout {
+  height: 45dvh !important;
+}
+.checkout-change {
+  background-color: transparent;
+  border: none;
+  margin-top: -1.5dvh;
+}
+.total-count-checkout {
+  margin-left: 30.6dvw;
+  margin-top: -5dvh;
+}
+.custom-hr-order {
+  margin-top: -1dvh;
+}
