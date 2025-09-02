@@ -1,0 +1,26 @@
+{
+  "name": "poc4-mern",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "back": "nodemon backend/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.0.0",
+    "express": "^5.1.0",
+    "fs": "^0.0.1-security",
+    "mariadb": "^3.4.2",
+    "multer": "^2.0.1",
+    "nodemon": "^3.1.10",
+    "path": "^0.12.7",
+    "sequelize": "^6.37.7",
+    "url": "^0.11.4"
+  }
+}
